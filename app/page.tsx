@@ -85,6 +85,12 @@ const majorAchievements = [
     detail: "Youth Empowerment Category · 2023",
   },
   {
+    icon: "fa-chart-simple",
+    title: "TOEIC 940 / 990",
+    subtitle: "English proficiency test · 2022",
+    detail: "Listening 495 · Reading 445 · Expired Aug 2024",
+  },
+  {
     icon: "fa-certificate",
     title: "KKNI Level II Certified",
     subtitle: "Software Engineering Competence",
