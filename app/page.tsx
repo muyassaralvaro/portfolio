@@ -86,9 +86,9 @@ const majorAchievements = [
   },
   {
     icon: "fa-chart-simple",
-    title: "TOEIC 945 / 990",
-    subtitle: "Official English Proficiency",
-    detail: "Listening 495 · Reading 450 · 2022",
+    title: "TOEIC 940 / 990",
+    subtitle: "English proficiency test · 2022",
+    detail: "Listening 495 · Reading 445 · Expired Aug 2024",
   },
   {
     icon: "fa-certificate",
